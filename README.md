@@ -24,31 +24,31 @@ This project is a backend API for a ride-sharing system built using Django and D
 
 ### Register
 
-POST /register/
+POST /api/register/
 
 ### Login
 
-POST /login/
+POST /api/login/
 
 ### Create Ride
 
-POST /ride/add/
+POST /api/addRide/
 
 ### View All Rides
 
-GET /rides/
+GET /api/allRides/
 
 ### Available Rides
 
-GET /rides/available/
+GET /api/availableRides/
 
 ### Accept Ride
 
-PUT /ride/update/<ride_id>/
+PUT /api/updateRide/<ride_id>/
 
 ### Update Driver Location
 
-PUT /ride/location/<ride_id>/
+PUT /api/updateLocation/<ride_id>/
 
 ## How to Run
 
